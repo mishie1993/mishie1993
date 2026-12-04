@@ -17,7 +17,9 @@ jobs:
           template: classic
           base: ""
           plugin_languages: yes
+          plugin_languages_indepth: yes
           plugin_languages_analysis_timeout: 15
+          plugin_languages_recent_days: 90
           plugin_languages_recent_categories: markup, programming
           plugin_languages_sections: most-used, recently-used
           config_display: dark
