@@ -6,5 +6,7 @@ a call beyond
 
 # 📊  Stats:
 ![](https://vercel.app)<br/>
-![](https://streak-stats.demolab.com/?user=mishie1993&theme=dark&hide_border=false)<br/>
-![](./languages.svg)
+![](https://demolab.com)<br/>
+<!-- profilescape:start -->
+<!-- profilescape:end -->
+
