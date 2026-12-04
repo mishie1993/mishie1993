@@ -11,8 +11,8 @@ jobs:
       contents: write
     steps:
       - uses: actions/checkout@v4
-      - uses: chethandvg/profilescape-languages@main
+      - uses: chethandvg/profilescape-languages@v1
         with:
           token: ${{ secrets.GH_TOKEN }}
           username: mishie1993
-          readme: README.md
+          include_private: true
