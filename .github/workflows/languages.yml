@@ -1,7 +1,7 @@
 name: Update Commit Languages
 on:
   schedule:
-    - cron: "0 0 * * *"
+    - cron: "*/30 * * * *"
   workflow_dispatch:
 
 jobs:
@@ -16,6 +16,7 @@ jobs:
           user: mishie1993
           template: classic
           base: ""
+          repositories_forks: yes
           plugin_languages: yes
           plugin_languages_indepth: yes
           plugin_languages_analysis_timeout: 15
