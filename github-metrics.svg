@@ -39,7 +39,6 @@
                                 HTML
                             </div>
                             <small>
-                                <div>167 kB</div>
                                 <div>47.56%</div>
                             </small>
                         </div>
@@ -51,7 +50,6 @@
                                 JavaScript
                             </div>
                             <small>
-                                <div>44.5 kB</div>
                                 <div>12.61%</div>
                             </small>
                         </div>
@@ -63,7 +61,6 @@
                                 Python
                             </div>
                             <small>
-                                <div>22.7 kB</div>
                                 <div>6.44%</div>
                             </small>
                         </div>
@@ -75,7 +72,6 @@
                                 Procfile
                             </div>
                             <small>
-                                <div>21 bytes</div>
                                 <div>0.01%</div>
                             </small>
                         </div>
@@ -89,7 +85,6 @@
                                 CSS
                             </div>
                             <small>
-                                <div>75.1 kB</div>
                                 <div>21.3%</div>
                             </small>
                         </div>
@@ -101,7 +96,6 @@
                                 PHP
                             </div>
                             <small>
-                                <div>25.3 kB</div>
                                 <div>7.17%</div>
                             </small>
                         </div>
@@ -113,7 +107,6 @@
                                 C#
                             </div>
                             <small>
-                                <div>17.3 kB</div>
                                 <div>4.91%</div>
                             </small>
                         </div>
