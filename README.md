@@ -1,4 +1,3 @@
-
 <p align="center"><b></b></p>
 
 ---
@@ -12,15 +11,15 @@
 <table align="center">
   <tr>
     <td align="center" valign="top" width="50%">
-      <img height="195" src="https://github-readme-stats.shion.dev/api?username=mishie1993&show_icons=true&include_all_commits=true&count_private=true&hide_border=false&border_color=1e293b&border_radius=16&bg_color=160,0d1117,151b2b&title_color=22d3ee&text_color=cbd5e1&icon_color=22d3ee" alt="GitHub stats" />
+      <img height="195" src="https://github-readme-stats.shion.dev/api?username=mishie1993&show_icons=true&include_all_commits=true&count_private=true&hide_border=false&border_color=1e293b&border_radius=16&bg_color=160,0d1117,151b2b&title_color=22d3ee&text_color=cbd5e1&icon_color=22d3ee&v=3" alt="GitHub stats" />
     </td>
     <td align="center" valign="top" width="50%">
-      <img height="195" src="https://streak-stats.demolab.com/?user=mishie1993&hide_border=false&border_radius=16&background=160,0d1117,151b2b&border=1e293b&stroke=1e293b&ring=22d3ee&fire=22d3ee&currStreakNum=e2e8f0&sideNums=e2e8f0&currStreakLabel=22d3ee&sideLabels=94a3b8&dates=64748b" alt="Streak stats" />
+      <img height="195" src="https://streak-stats.demolab.com/?user=mishie1993&hide_border=false&border_radius=16&background=160,0d1117,151b2b&border=1e293b&stroke=1e293b&ring=22d3ee&fire=22d3ee&currStreakNum=e2e8f0&sideNums=e2e8f0&currStreakLabel=22d3ee&sideLabels=94a3b8&dates=64748b&v=3" alt="Streak stats" />
     </td>
   </tr>
   <tr>
     <td align="center" colspan="2">
-      <img src="./github-metrics.svg" alt="Languages weighted by commits" />
+      <img src="./github-metrics.svg?v=3" alt="Languages weighted by commits" />
     </td>
   </tr>
 </table>
