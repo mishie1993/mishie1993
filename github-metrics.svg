@@ -21,13 +21,13 @@
                         <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="216.50701933999972" height="8" fill="#e34c26"/>
-                    <rect mask="url(#languages-bar)" x="216.50701933999972" y="0" width="96.96624265458675" height="8" fill="#663399"/>
-                    <rect mask="url(#languages-bar)" x="313.4732619945865" y="0" width="57.4169389787246" height="8" fill="#f1e05a"/>
-                    <rect mask="url(#languages-bar)" x="370.8902009733111" y="0" width="32.638626705748706" height="8" fill="#4F5D95"/>
-                    <rect mask="url(#languages-bar)" x="403.52882767905976" y="0" width="30.12905487847636" height="8" fill="#3572A5"/>
-                    <rect mask="url(#languages-bar)" x="433.6578825575361" y="0" width="26.31502180833906" height="8" fill="#7355dd"/>
-                    <rect mask="url(#languages-bar)" x="459.97290436587514" y="0" width="0.027095634124791382" height="8" fill="#3B2F63"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="216.51977312381132" height="8" fill="#e34c26"/>
+                    <rect mask="url(#languages-bar)" x="216.51977312381132" y="0" width="96.97195464720303" height="8" fill="#663399"/>
+                    <rect mask="url(#languages-bar)" x="313.4917277710144" y="0" width="57.42032123962815" height="8" fill="#f1e05a"/>
+                    <rect mask="url(#languages-bar)" x="370.91204901064253" y="0" width="32.64054935005919" height="8" fill="#4F5D95"/>
+                    <rect mask="url(#languages-bar)" x="403.55259836070167" y="0" width="30.130829691383305" height="8" fill="#3572A5"/>
+                    <rect mask="url(#languages-bar)" x="433.683428052085" y="0" width="26.28947471766706" height="8" fill="#7355dd"/>
+                    <rect mask="url(#languages-bar)" x="459.97290276975207" y="0" width="0.02709723024791441" height="8" fill="#3B2F63"/>
                 </svg>
                 <div class="row fill-width">
                     <section>
